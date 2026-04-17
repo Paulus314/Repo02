@@ -13,4 +13,4 @@ En este proyecto se han aplicado diferentes funcionalidades de **Git**.
 
 1. Archivo `README.md` con la documentación del proyecto  
 2. Archivo `.gitignore` configurado para Python  
-3. Archivos de prueba utilizados durante la práctica  
+3. Archivos de prueba utilizados durante la práctica   -v
